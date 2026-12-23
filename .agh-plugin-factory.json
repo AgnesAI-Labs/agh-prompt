@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-prompt",
+  "canonicalId": "npm:dsh-prompt@0.4.41",
+  "sourceDigest": "sha256:1e4ba5d9c758d34b0c7387982db9ee5d0f40304655f516a2a9cca0c2698cbc51",
+  "candidateDigest": "sha256:b30dde24c47f8d544d2362dfa82b8f908f575d839a374be2113f7eda36d89365"
+}
