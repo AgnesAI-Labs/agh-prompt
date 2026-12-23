@@ -1,0 +1,51 @@
+{
+  "name": "agh-prompt",
+  "version": "0.4.41",
+  "description": "Prompt toolbox: 24 preset prompt templates with labels, search, smart draft matching, insertion payloads with a caret offset, and a revision-guarded personal template library.",
+  "keywords": [
+    "agh-plugin",
+    "prompt",
+    "prompts",
+    "templates",
+    "prompt-templates",
+    "preset-prompts",
+    "toolbox"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "data",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-prompt/main",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Prompt Toolbox",
+          "summary": "24 preset prompt templates, label rules, smart draft matching and a personal template library.",
+          "description": "Searches and filters the shipped 24 prompt templates, resolves one template into the exact text plus caret offset to place into a prompt, scores a draft against the smart-mode word tables, validates labels and ink colours with the source rules, and keeps custom templates, usage, pins and preferences in a revision-guarded workspace file."
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
